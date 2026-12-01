@@ -1089,20 +1089,41 @@
         "name": "Bristol City"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "reportContent": null,
       "details": {
         "stadium": "Riverside Stadium",
-        "attendance": null,
+        "attendance": "29,316",
         "awayAttendance": null,
-        "goals": [],
+        "goals": [
+          {
+            "minute": 40,
+            "addedTime": null,
+            "team": "Middlesbrough",
+            "scorer": "Adilson Malanda",
+            "assist": "Sebastian Berhalter",
+            "ownGoal": false
+          },
+          {
+            "minute": 54,
+            "addedTime": null,
+            "team": "Middlesbrough",
+            "scorer": "David Strelec",
+            "assist": "Amario Cozier-Duberry",
+            "ownGoal": false
+          }
+        ],
         "redCards": [],
-        "playerOfTheMatch": null,
+        "playerOfTheMatch": "Adilson Malanda",
+        "playerOfTheMatchTeam": "home",
         "tableAfterMatch": null
       },
-      "sources": null
+      "sources": [
+        "https://www.mfc.co.uk/matches/mens/2026/g2647433",
+        "https://www.mfc.co.uk/news/2026/november/21/match-review--boro-2-bristol-city-0/"
+      ]
     },
     {
       "id": "2026-11-24-middlesbrough-swansea-city",
@@ -1118,20 +1139,49 @@
         "name": "Swansea City"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "reportContent": null,
       "details": {
         "stadium": "Riverside Stadium",
-        "attendance": null,
+        "attendance": "26,960",
         "awayAttendance": null,
-        "goals": [],
+        "goals": [
+          {
+            "minute": 9,
+            "addedTime": null,
+            "team": "Middlesbrough",
+            "scorer": "Myles Peart-Harris",
+            "assist": "Neto Borges",
+            "ownGoal": false
+          },
+          {
+            "minute": 22,
+            "addedTime": null,
+            "team": "Swansea City",
+            "scorer": "Joseph Opoku",
+            "assist": null,
+            "ownGoal": false
+          },
+          {
+            "minute": 54,
+            "addedTime": null,
+            "team": "Middlesbrough",
+            "scorer": "Will Lankshear",
+            "assist": "Myles Peart-Harris",
+            "ownGoal": false
+          }
+        ],
         "redCards": [],
-        "playerOfTheMatch": null,
+        "playerOfTheMatch": "Myles Peart-Harris",
+        "playerOfTheMatchTeam": "home",
         "tableAfterMatch": null
       },
-      "sources": null
+      "sources": [
+        "https://www.mfc.co.uk/matches/mens/2026/g2647445",
+        "https://www.mfc.co.uk/news/2026/november/24/match-review--boro-2-swansea-city-1/"
+      ]
     },
     {
       "id": "2026-11-27-southampton-middlesbrough",
@@ -1147,20 +1197,41 @@
         "name": "Middlesbrough"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "reportContent": null,
       "details": {
         "stadium": "St. Mary's Stadium",
-        "attendance": null,
+        "attendance": "30,362",
         "awayAttendance": null,
-        "goals": [],
+        "goals": [
+          {
+            "minute": 59,
+            "addedTime": null,
+            "team": "Southampton",
+            "scorer": "Ryan Manning",
+            "assist": "James Bree",
+            "ownGoal": false
+          },
+          {
+            "minute": 79,
+            "addedTime": null,
+            "team": "Southampton",
+            "scorer": "Finn Azaz",
+            "assist": null,
+            "ownGoal": false
+          }
+        ],
         "redCards": [],
         "playerOfTheMatch": null,
+        "playerOfTheMatchTeam": null,
         "tableAfterMatch": null
       },
-      "sources": null
+      "sources": [
+        "https://www.mfc.co.uk/matches/mens/2026/g2647461",
+        "https://www.mfc.co.uk/news/2026/november/27/match-review--southampton-2-boro-0/"
+      ]
     },
     {
       "id": "2026-12-05-middlesbrough-derby-county",
