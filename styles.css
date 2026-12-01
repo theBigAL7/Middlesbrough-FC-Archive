@@ -702,3 +702,24 @@ html {
     object-fit: cover;
 }
 
+.article .img_center,
+.article .copyright,
+.article .center,
+.article .article-meta {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.article hr {
+  width: 100%;
+}
+
+.article table {
+  width: 100%;
+}
+
+.article video,
+.article img {
+  max-width: 100%;
+}
